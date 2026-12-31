@@ -6,6 +6,13 @@ I have been building web and mobile applications since 2015. Today I lead the fr
 
 [andrepangestu.com](https://andrepangestu.com) · [LinkedIn](https://www.linkedin.com/in/andre-pangestu) · [YouTube](https://www.youtube.com/@AndrePangestu) · [Email](mailto:andre.pangestu22@gmail.com)
 
+## Highlights
+
+- **Reach.** At RCTI I built web solutions for the main streaming portal and high-profile event sites, serving millions of users, including a secure e-voting system.
+- **Fintech.** At Batumbu and Uang Teman I worked on lending platforms: loan disbursement workflows, compliance features with international teams, and collector tracking tools.
+- **Reliability.** At Broom and Catalyst I kept web and mobile apps stable with Datadog monitoring and SonarQube quality gates.
+- **Leadership.** At LMESH I lead the team hands-on: technical direction, code reviews and mentoring.
+
 ## Career path
 
 <img src="assets/journey.svg" width="100%" alt="Career path from 2015 to now: RCTI, Fazz, Uang Teman, Batumbu, Catalyst, Broom, Andreideas and LMESH. The full list is in the table below.">
@@ -44,6 +51,14 @@ I have been building web and mobile applications since 2015. Today I lead the fr
 | [GitHub Repositories Explorer](https://github.com/andrepangestu/github-repositories-explorer) | Search GitHub users and browse their repositories through the GitHub REST API. | React 19, TypeScript, Vite, Tailwind CSS | [Open](https://andrepangestu.github.io/github-repositories-explorer/) |
 | [Music iTunes App](https://github.com/andrepangestu/music-itunes-app) | Search music on the iTunes API. | React 18, TypeScript, Tailwind CSS | [Open](https://music-itunes.netlify.app) |
 
-Most of my client work lives in private repositories. Case studies are on [andrepangestu.com/portfolio](https://andrepangestu.com/portfolio).
+Most of my client work lives in private repositories.
+
+## Freelance services
+
+As Andreideas I build web solutions for companies, using Next.js, Laravel and TypeScript:
+
+- **Company profile websites** for corporate clients.
+- **Custom CMS platforms**, so your team can manage its own content.
+- **Internal tools and dashboards** that make daily operations more efficient.
 
 <p align="center"><a href="https://andrepangestu.com/contact"><img src="assets/cta.svg" width="400" alt="Let’s work together"></a></p>
